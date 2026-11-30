@@ -1,0 +1,17 @@
+{
+  "user": "shubert",
+  "host": "portfolio",
+  "path": "~",
+  "symbol": ">",
+  "status": {
+    "label": "available",
+    "tone": "green",
+    "visible": true
+  },
+  "resume": {
+    "label": "↓ resume.pdf",
+    "href": "/resume.pdf",
+    "external": false,
+    "download": true
+  }
+}
