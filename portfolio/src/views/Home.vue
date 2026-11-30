@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 import AboutSection from '../components/AboutSection.vue'
 import Projects from '../components/Projects.vue'
 import Experience from '../components/Experience.vue'
